@@ -1,0 +1,7 @@
+
+name,phone,account_number,card,loan_amount,balance,transactions
+Arun,9876543210,123456789012,Debit Card,50000,25000,"UPI payment 500,ATM withdrawal 2000"
+Priya,9876543211,123456789013,Credit Card,100000,45000,"Online shopping 1500,UPI payment 700"
+Rahul,9876543212,123456789014,Debit Card,0,18000,"ATM withdrawal 1000,UPI payment 300"
+Divya,9876543213,123456789015,Both Cards,75000,65000,"Salary credited 30000,UPI payment 2000"
+Karthik,9876543214,123456789016,No Card,25000,12000,"UPI payment 800,ATM withdrawal 500"
